@@ -1,19 +1,10 @@
 # RehabX Physical Therapy Applications
 
-Public privacy policies for the RehabX Doctor and RehabX Patient mobile apps (MUIC).
+Privacy policies for the RehabX mobile apps (MUIC).
 
-## GitHub Pages setup
+**Site:** https://woravutnge.github.io/RehabX-Physical-therapy-applications/
 
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Choose branch **`main`** and folder **`/ (root)`**.
-4. Save. After a few minutes, the site will be live at:
-
-   **https://woravutnge.github.io/RehabX-Physical-therapy-applications/**
-
-## Google Play — Privacy policy URLs
-
-| App | URL |
-|-----|-----|
-| **RehabX Doctor** | https://woravutnge.github.io/RehabX-Physical-therapy-applications/privacy-doctor.html |
-| **RehabX Patient** | https://woravutnge.github.io/RehabX-Physical-therapy-applications/privacy-patient.html |
+| App | Privacy policy |
+|-----|----------------|
+| RehabX Doctor | [privacy-doctor.html](https://woravutnge.github.io/RehabX-Physical-therapy-applications/privacy-doctor.html) |
+| RehabX Patient | [privacy-patient.html](https://woravutnge.github.io/RehabX-Physical-therapy-applications/privacy-patient.html) |
